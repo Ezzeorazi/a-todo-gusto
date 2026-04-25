@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #c8451a;
+  --color-brand-secondary: #f5a623;
+  --color-brand-dark: #1a0a00;
+  --color-brand-cream: #fdf6ec;
+  --font-display: 'Playfair Display', serif;
+  --font-body: 'Poppins', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-brand-cream);
+  color: var(--color-brand-dark);
+  margin: 0;
+}
+
+#root {
+  width: 100%;
+}
